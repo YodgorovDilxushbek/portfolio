@@ -3,9 +3,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Toshtemirov Oyatillo portfolio sahifasi",
+  title: "Yodgorov Dilxushbek portfolio sahifasi",
   description:
-    "Toshtemirov Oyatillo haqida barcha ma'lumotlarni bu yerdan topishingiz mumkin. Barcha yangiliklar toshtemirov.uz sahifasida",
+    "Yodgorov Dilxushbek haqida barcha ma'lumotlarni bu yerdan topishingiz mumkin. Barcha yangiliklar yodgorov.uz sahifasida",
 };
 
 export default function RootLayout({ children }) {
